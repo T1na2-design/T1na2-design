@@ -62,6 +62,4 @@
 
 ---
 
-<p align="center">
- <img src="https://fabrikbrands.com/wp-content/uploads/Demon-Slayer-Logo.png" alt="Demon Slayer Logo" width="150"/>
-</p>
+
