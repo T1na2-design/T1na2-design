@@ -1,7 +1,7 @@
 const fs = require("fs");
 const https = require("https");
 
-https.get("https://animechan.vercel.app/api/random", (res) => {
+const API_URL = "https://animechan.io/api/v1/quotes/random", (res) => {
   let data = "";
 
   res.on("data", (chunk) => {
