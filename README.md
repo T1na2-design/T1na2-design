@@ -8,8 +8,8 @@
 
 ### 🌸 About Me 🌸
 
-- 👀 I’m interested in **Anime**, **IT**, **Content Creating**, and **Cooking**
-- 🌱 I’m currently learning **Software Development**
+- 👀 I'm interested in **Anime**, **IT**, **Content Creating**, and **Cooking**
+- 🌱 I'm currently learning **Software Development**
 - 😄 Pronouns: **She/Her**
 - ⚡ Fun fact: I'm an **at-home chef and baker**! 🍰👩‍🍳
 
@@ -28,11 +28,23 @@
 
 ---
 
+### 📂 My Repositories
+
+| Repository | Description |
+|------------|-------------|
+| [CyberHub_Chatbot](https://github.com/T1na2-design/CyberHub_Chatbot) | Cybersecurity awareness chatbot project |
+| [PROGRAMMING-2B-POE-](https://github.com/T1na2-design/PROGRAMMING-2B-POE-) | Programming 2B Portfolio of Evidence (POE) |
+| [RaceDayAPI](https://github.com/T1na2-design/RaceDayAPI) | API for race day management |
+| [TypeSonic](https://github.com/T1na2-design/TypeSonic) | Typing-focused project |
+
+> 💡 You can also pin your best repos on your GitHub profile page (Profile → Customize your pins).
+
+---
 
 ### 🧿 Badges & Fun Counters
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tina2-design&style=flat-square&color=blue" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=T1na2-design&style=flat-square&color=blue" alt="Profile views"/>
   <img src="https://img.shields.io/badge/Anime-lover-%23FF69B4?style=flat-square&logo=funimation&logoColor=white"/>
   <img src="https://img.shields.io/badge/Coding%20&%20Cooking-Fusion%20Style-orange?style=flat-square"/>
 </p>
@@ -51,14 +63,14 @@
 
 > *"Set your heart ablaze!"* – Kyojuro Rengoku 🔥  
 > I code with passion and plate my food like an artist.  
-> Let’s build and create with anime spirit & good flavor!
+> Let's build and create with anime spirit & good flavor!
 
 ---
 
-### 🔗 Let’s Connect!
+### 🔗 Let's Connect!
 
 - 📸 [Instagram IG:@Marsh3llow2](https://instagram.com/marshm3llow2)
-- 🧁 Want to collab on a cooking blog + dev repo? Let’s chat!
+- 🧁 Want to collab on a cooking blog + dev repo? Let's chat!
 
 ---
 
